@@ -1,3 +1,5 @@
+[Home](https://github.com/desfpc/iceCMS2/wiki)
+
 ## Setup:
 - Clone repository, set up your webserver to work with {repository foldder}/web
 - cd to {repository foldder}

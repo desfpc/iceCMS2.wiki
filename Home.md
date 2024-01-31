@@ -1,4 +1,4 @@
-Languages: **En**|Ru
+Languages: **En**|[Ru](https://github.com/desfpc/iceCMS2/wiki/Главная)
 
 # iceCMS2 wiki!
 
